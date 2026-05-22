@@ -1,0 +1,49 @@
+header{
+    display: flex;
+    box-sizing: border-box;
+    width:100%;
+    background: #f0f0f0;
+    justify-content:space-between;
+    position:fixed;
+    padding: 20px 200px;
+    z-index:999;}
+
+    .logo{
+        text-decoration:none;
+        font-size: 1.8em;
+        font-weight: 700;
+        color:#3a6cf4;
+        text-transform: uppercase;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+    .nav-bar a{
+        text-decoration:none;
+        color:#333;
+        font-size: 1.2em;
+        font-weight: 500;
+        margin-left: 30px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+    nav a:hover{color:#a33af4; 
+    }
+
+    .main{
+        display: flex;
+        height: 100vh;
+        align-items:center;
+        padding:100px 200px;
+        font-family: cursive;
+    }
+    @media(max-width: 750) {
+        body{
+            font-size: 12px;
+        }
+        
+    }
+     @media(max-width: 400) {
+        body{
+            font-size: 10px;
+        }
+        
+     }    
+    
